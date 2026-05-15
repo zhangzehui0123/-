@@ -1,0 +1,984 @@
+{
+  "finetune": {
+    "mode": "mock",
+    "model_path": "N/A (mock mode)",
+    "num_samples": 20,
+    "overall": {
+      "rouge1": 0.8886,
+      "rouge2": 0.7837,
+      "rougeL": 0.8882,
+      "bleu-4": 0.6908
+    },
+    "factual_accuracy": {
+      "price_extraction_rate": 0.9,
+      "total_price_checks": 20,
+      "correct_prices": 18
+    },
+    "per_category": {
+      "other": {
+        "rouge1": 0.8814,
+        "rouge2": 0.7701,
+        "rougeL": 0.8814,
+        "count": 7
+      },
+      "price_query": {
+        "rouge1": 0.8793,
+        "rouge2": 0.7563,
+        "rougeL": 0.8793,
+        "count": 5
+      },
+      "comparison": {
+        "rouge1": 0.9176,
+        "rouge2": 0.8458,
+        "rougeL": 0.9176,
+        "count": 4
+      },
+      "budget_recommend": {
+        "rouge1": 0.8923,
+        "rouge2": 0.7912,
+        "rougeL": 0.8894,
+        "count": 3
+      },
+      "detail_query": {
+        "rouge1": 0.8594,
+        "rouge2": 0.746,
+        "rougeL": 0.8594,
+        "count": 1
+      }
+    }
+  },
+  "rag": {
+    "test_set_size": 18,
+    "retrieval": {
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "precision@1": 0.0,
+      "precision@3": 0.0,
+      "precision@5": 0.0,
+      "mrr": 0.0
+    },
+    "faithfulness": {
+      "avg_faithfulness": 4.0,
+      "min_score": 4,
+      "max_score": 4,
+      "details": [
+        {
+          "query": "秦PLUS DM-i的油耗表现怎么样？",
+          "score": 4,
+          "expected_contains": [
+            "3.8",
+            "油耗",
+            "亏电"
+          ]
+        },
+        {
+          "query": "20万以内最好的纯电SUV有哪些？",
+          "score": 4,
+          "expected_contains": [
+            "纯电",
+            "SUV"
+          ]
+        },
+        {
+          "query": "Model 3的辅助驾驶好用吗？",
+          "score": 4,
+          "expected_contains": [
+            "Autopilot",
+            "辅助驾驶"
+          ]
+        },
+        {
+          "query": "理想L7和L9有什么区别？",
+          "score": 4,
+          "expected_contains": [
+            "L7",
+            "L9",
+            "空间"
+          ]
+        },
+        {
+          "query": "汉EV的续航真实吗？高速能跑多远？",
+          "score": 4,
+          "expected_contains": [
+            "续航",
+            "610",
+            "高速"
+          ]
+        },
+        {
+          "query": "哈弗H6家用怎么样？空间大吗？",
+          "score": 4,
+          "expected_contains": [
+            "空间",
+            "家用",
+            "SUV"
+          ]
+        },
+        {
+          "query": "10万左右有什么省油的轿车推荐？",
+          "score": 4,
+          "expected_contains": [
+            "省油",
+            "轿车"
+          ]
+        },
+        {
+          "query": "小鹏P7的智能座舱体验如何？",
+          "score": 4,
+          "expected_contains": [
+            "智能",
+            "XNGP",
+            "辅助驾驶"
+          ]
+        },
+        {
+          "query": "蔚来ET5换电方便吗？",
+          "score": 4,
+          "expected_contains": [
+            "换电",
+            "3分钟"
+          ]
+        },
+        {
+          "query": "凯美瑞和雅阁哪个好？",
+          "score": 4,
+          "expected_contains": [
+            "凯美瑞",
+            "雅阁"
+          ]
+        },
+        {
+          "query": "银河L7的混动系统怎么样？",
+          "score": 4,
+          "expected_contains": [
+            "雷神",
+            "DHT",
+            "混动"
+          ]
+        },
+        {
+          "query": "宝马3系操控怎么样？",
+          "score": 4,
+          "expected_contains": [
+            "操控",
+            "后驱"
+          ]
+        },
+        {
+          "query": "沃尔沃S60安全性怎么样？",
+          "score": 4,
+          "expected_contains": [
+            "安全",
+            "City Safety"
+          ]
+        },
+        {
+          "query": "30万买什么SUV好？",
+          "score": 4,
+          "expected_contains": [
+            "SUV",
+            "30万"
+          ]
+        },
+        {
+          "query": "零跑C11配置真的很高吗？",
+          "score": 4,
+          "expected_contains": [
+            "配置",
+            "全景天窗",
+            "360"
+          ]
+        },
+        {
+          "query": "问界M5的鸿蒙座舱好用吗？",
+          "score": 4,
+          "expected_contains": [
+            "鸿蒙",
+            "华为",
+            "座舱"
+          ]
+        },
+        {
+          "query": "凯迪拉克CT5值得买吗？",
+          "score": 4,
+          "expected_contains": [
+            "后驱",
+            "性价比"
+          ]
+        },
+        {
+          "query": "雷克萨斯ES混动油耗多少？",
+          "score": 4,
+          "expected_contains": [
+            "油耗",
+            "4.8",
+            "混动"
+          ]
+        }
+      ]
+    },
+    "relevance": {
+      "relevance_rate": 1.0,
+      "relevant_count": 18,
+      "total": 18
+    }
+  },
+  "agent": {
+    "test_set_size": 18,
+    "intent_classification": {
+      "accuracy": 0.7778,
+      "correct": 14,
+      "total": 18,
+      "per_intent": {
+        "recommend": {
+          "accuracy": 1.0,
+          "correct": 4,
+          "total": 4
+        },
+        "detail": {
+          "accuracy": 0.6667,
+          "correct": 2,
+          "total": 3
+        },
+        "compare": {
+          "accuracy": 1.0,
+          "correct": 3,
+          "total": 3
+        },
+        "review": {
+          "accuracy": 0.25,
+          "correct": 1,
+          "total": 4
+        },
+        "search": {
+          "accuracy": 1.0,
+          "correct": 2,
+          "total": 2
+        },
+        "chat": {
+          "accuracy": 1.0,
+          "correct": 2,
+          "total": 2
+        }
+      },
+      "details": [
+        {
+          "query": "15万以内有什么省油的SUV推荐？",
+          "expected": "recommend",
+          "predicted": "recommend",
+          "correct": true
+        },
+        {
+          "query": "比亚迪秦PLUS DM-i怎么样？",
+          "expected": "detail",
+          "predicted": "detail",
+          "correct": true
+        },
+        {
+          "query": "Model 3和汉EV哪个好？",
+          "expected": "compare",
+          "predicted": "compare",
+          "correct": true
+        },
+        {
+          "query": "20-30万的轿车有什么推荐？",
+          "expected": "recommend",
+          "predicted": "recommend",
+          "correct": true
+        },
+        {
+          "query": "理想L7的车主口碑怎么样？",
+          "expected": "review",
+          "predicted": "detail",
+          "correct": false
+        },
+        {
+          "query": "哈弗H6多少钱？",
+          "expected": "search",
+          "predicted": "search",
+          "correct": true
+        },
+        {
+          "query": "10万以下的新能源车有哪些？",
+          "expected": "recommend",
+          "predicted": "recommend",
+          "correct": true
+        },
+        {
+          "query": "凯美瑞和雅阁对比一下",
+          "expected": "compare",
+          "predicted": "compare",
+          "correct": true
+        },
+        {
+          "query": "小鹏P7的续航真实吗？",
+          "expected": "review",
+          "predicted": "review",
+          "correct": true
+        },
+        {
+          "query": "30万以上的豪华SUV推荐",
+          "expected": "recommend",
+          "predicted": "recommend",
+          "correct": true
+        },
+        {
+          "query": "宝马3系怎么样？值得买吗？",
+          "expected": "detail",
+          "predicted": "detail",
+          "correct": true
+        },
+        {
+          "query": "汉EV的续航表现怎么样？",
+          "expected": "review",
+          "predicted": "detail",
+          "correct": false
+        },
+        {
+          "query": "你好",
+          "expected": "chat",
+          "predicted": "chat",
+          "correct": true
+        },
+        {
+          "query": "什么是增程式电动车？",
+          "expected": "chat",
+          "predicted": "chat",
+          "correct": true
+        },
+        {
+          "query": "特斯拉Model Y有什么优缺点？",
+          "expected": "detail",
+          "predicted": "chat",
+          "correct": false
+        },
+        {
+          "query": "领克03和思域哪个好？",
+          "expected": "compare",
+          "predicted": "compare",
+          "correct": true
+        },
+        {
+          "query": "找一下15万左右的轿车",
+          "expected": "search",
+          "predicted": "search",
+          "correct": true
+        },
+        {
+          "query": "极氪007的800V快充怎么样？",
+          "expected": "review",
+          "predicted": "detail",
+          "correct": false
+        }
+      ]
+    },
+    "tool_selection": {
+      "accuracy": 0.7222,
+      "correct": 13,
+      "total": 18,
+      "details": [
+        {
+          "query": "15万以内有什么省油的SUV推荐？",
+          "expected_tools": [
+            "search_cars_by_budget"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": true
+        },
+        {
+          "query": "比亚迪秦PLUS DM-i怎么样？",
+          "expected_tools": [
+            "get_car_details"
+          ],
+          "actual_tools": [
+            "get_car_details"
+          ],
+          "correct": true
+        },
+        {
+          "query": "Model 3和汉EV哪个好？",
+          "expected_tools": [
+            "compare_cars"
+          ],
+          "actual_tools": [
+            "compare_cars"
+          ],
+          "correct": true
+        },
+        {
+          "query": "20-30万的轿车有什么推荐？",
+          "expected_tools": [
+            "search_cars_by_budget"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": true
+        },
+        {
+          "query": "理想L7的车主口碑怎么样？",
+          "expected_tools": [
+            "search_car_reviews"
+          ],
+          "actual_tools": [
+            "get_car_details"
+          ],
+          "correct": false
+        },
+        {
+          "query": "哈弗H6多少钱？",
+          "expected_tools": [
+            "get_car_details"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": false
+        },
+        {
+          "query": "10万以下的新能源车有哪些？",
+          "expected_tools": [
+            "search_cars_by_budget"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": true
+        },
+        {
+          "query": "凯美瑞和雅阁对比一下",
+          "expected_tools": [
+            "compare_cars"
+          ],
+          "actual_tools": [
+            "compare_cars"
+          ],
+          "correct": true
+        },
+        {
+          "query": "小鹏P7的续航真实吗？",
+          "expected_tools": [
+            "search_car_reviews"
+          ],
+          "actual_tools": [
+            "search_car_reviews"
+          ],
+          "correct": true
+        },
+        {
+          "query": "30万以上的豪华SUV推荐",
+          "expected_tools": [
+            "search_cars_by_budget"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": true
+        },
+        {
+          "query": "宝马3系怎么样？值得买吗？",
+          "expected_tools": [
+            "get_car_details"
+          ],
+          "actual_tools": [
+            "get_car_details"
+          ],
+          "correct": true
+        },
+        {
+          "query": "汉EV的续航表现怎么样？",
+          "expected_tools": [
+            "search_car_reviews"
+          ],
+          "actual_tools": [
+            "get_car_details"
+          ],
+          "correct": false
+        },
+        {
+          "query": "你好",
+          "expected_tools": [],
+          "actual_tools": [],
+          "correct": true
+        },
+        {
+          "query": "什么是增程式电动车？",
+          "expected_tools": [],
+          "actual_tools": [],
+          "correct": true
+        },
+        {
+          "query": "特斯拉Model Y有什么优缺点？",
+          "expected_tools": [
+            "get_car_details"
+          ],
+          "actual_tools": [],
+          "correct": false
+        },
+        {
+          "query": "领克03和思域哪个好？",
+          "expected_tools": [
+            "compare_cars"
+          ],
+          "actual_tools": [
+            "compare_cars"
+          ],
+          "correct": true
+        },
+        {
+          "query": "找一下15万左右的轿车",
+          "expected_tools": [
+            "search_cars_by_budget"
+          ],
+          "actual_tools": [
+            "search_cars_by_budget"
+          ],
+          "correct": true
+        },
+        {
+          "query": "极氪007的800V快充怎么样？",
+          "expected_tools": [
+            "search_car_reviews"
+          ],
+          "actual_tools": [
+            "get_car_details"
+          ],
+          "correct": false
+        }
+      ]
+    },
+    "parameter_extraction": {
+      "budget_accuracy": 0.8889,
+      "body_type_accuracy": 1.0,
+      "model_name_accuracy": 0.8333,
+      "overall": 0.9074,
+      "details": [
+        {
+          "query": "15万以内有什么省油的SUV推荐？",
+          "expected_params": {
+            "budget_min": null,
+            "budget_max": 15,
+            "body_type": "SUV"
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": 15.0,
+            "body_type": "SUV",
+            "model_names": []
+          }
+        },
+        {
+          "query": "比亚迪秦PLUS DM-i怎么样？",
+          "expected_params": {
+            "model_names": [
+              "秦PLUS DM-i"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "秦PLUS"
+            ]
+          }
+        },
+        {
+          "query": "Model 3和汉EV哪个好？",
+          "expected_params": {
+            "model_names": [
+              "Model 3",
+              "汉EV"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "Model 3",
+              "汉EV"
+            ]
+          }
+        },
+        {
+          "query": "20-30万的轿车有什么推荐？",
+          "expected_params": {
+            "budget_min": 20,
+            "budget_max": 30,
+            "body_type": "轿车"
+          },
+          "extracted_params": {
+            "budget_min": 20.0,
+            "budget_max": 30.0,
+            "body_type": "轿车",
+            "model_names": []
+          }
+        },
+        {
+          "query": "理想L7的车主口碑怎么样？",
+          "expected_params": {
+            "model_names": [
+              "L7"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "L7"
+            ]
+          }
+        },
+        {
+          "query": "哈弗H6多少钱？",
+          "expected_params": {
+            "model_names": [
+              "H6"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "H6"
+            ]
+          }
+        },
+        {
+          "query": "10万以下的新能源车有哪些？",
+          "expected_params": {
+            "budget_min": null,
+            "budget_max": 10,
+            "body_type": "新能源"
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": "新能源",
+            "model_names": []
+          }
+        },
+        {
+          "query": "凯美瑞和雅阁对比一下",
+          "expected_params": {
+            "model_names": [
+              "凯美瑞",
+              "雅阁"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "凯美瑞",
+              "雅阁"
+            ]
+          }
+        },
+        {
+          "query": "小鹏P7的续航真实吗？",
+          "expected_params": {
+            "model_names": [
+              "P7"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "P7"
+            ]
+          }
+        },
+        {
+          "query": "30万以上的豪华SUV推荐",
+          "expected_params": {
+            "budget_min": 30,
+            "budget_max": null,
+            "body_type": "SUV"
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": "SUV",
+            "model_names": []
+          }
+        },
+        {
+          "query": "宝马3系怎么样？值得买吗？",
+          "expected_params": {
+            "model_names": [
+              "3系"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "3系"
+            ]
+          }
+        },
+        {
+          "query": "汉EV的续航表现怎么样？",
+          "expected_params": {
+            "model_names": [
+              "汉EV"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "汉EV"
+            ]
+          }
+        },
+        {
+          "query": "你好",
+          "expected_params": {},
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": []
+          }
+        },
+        {
+          "query": "什么是增程式电动车？",
+          "expected_params": {},
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": []
+          }
+        },
+        {
+          "query": "特斯拉Model Y有什么优缺点？",
+          "expected_params": {
+            "model_names": [
+              "Model Y"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": [
+              "Model Y"
+            ]
+          }
+        },
+        {
+          "query": "领克03和思域哪个好？",
+          "expected_params": {
+            "model_names": [
+              "领克03",
+              "思域"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": []
+          }
+        },
+        {
+          "query": "找一下15万左右的轿车",
+          "expected_params": {
+            "budget_min": 13,
+            "budget_max": 17,
+            "body_type": "轿车"
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": "轿车",
+            "model_names": []
+          }
+        },
+        {
+          "query": "极氪007的800V快充怎么样？",
+          "expected_params": {
+            "model_names": [
+              "007"
+            ]
+          },
+          "extracted_params": {
+            "budget_min": null,
+            "budget_max": null,
+            "body_type": null,
+            "model_names": []
+          }
+        }
+      ]
+    },
+    "end_to_end": {
+      "completion_rate": 0.9444,
+      "completed": 17,
+      "total": 18,
+      "details": [
+        {
+          "query": "15万以内有什么省油的SUV推荐？",
+          "expected_contains": [
+            "SUV"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "比亚迪秦PLUS DM-i怎么样？",
+          "expected_contains": [
+            "比亚迪",
+            "油耗"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "Model 3和汉EV哪个好？",
+          "expected_contains": [
+            "Model 3",
+            "汉EV"
+          ],
+          "hits": 2,
+          "correct": true
+        },
+        {
+          "query": "20-30万的轿车有什么推荐？",
+          "expected_contains": [
+            "轿车"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "理想L7的车主口碑怎么样？",
+          "expected_contains": [
+            "理想"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "哈弗H6多少钱？",
+          "expected_contains": [
+            "H6"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "10万以下的新能源车有哪些？",
+          "expected_contains": [
+            "新能源"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "凯美瑞和雅阁对比一下",
+          "expected_contains": [
+            "凯美瑞",
+            "雅阁"
+          ],
+          "hits": 2,
+          "correct": true
+        },
+        {
+          "query": "小鹏P7的续航真实吗？",
+          "expected_contains": [
+            "续航"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "30万以上的豪华SUV推荐",
+          "expected_contains": [
+            "SUV"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "宝马3系怎么样？值得买吗？",
+          "expected_contains": [
+            "宝马",
+            "操控"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "汉EV的续航表现怎么样？",
+          "expected_contains": [
+            "续航"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "你好",
+          "expected_contains": [],
+          "hits": 0,
+          "correct": false
+        },
+        {
+          "query": "什么是增程式电动车？",
+          "expected_contains": [
+            "增程"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "特斯拉Model Y有什么优缺点？",
+          "expected_contains": [
+            "Model Y"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "领克03和思域哪个好？",
+          "expected_contains": [
+            "领克03",
+            "思域"
+          ],
+          "hits": 2,
+          "correct": true
+        },
+        {
+          "query": "找一下15万左右的轿车",
+          "expected_contains": [
+            "轿车"
+          ],
+          "hits": 1,
+          "correct": true
+        },
+        {
+          "query": "极氪007的800V快充怎么样？",
+          "expected_contains": [
+            "800V",
+            "快充"
+          ],
+          "hits": 2,
+          "correct": true
+        }
+      ]
+    }
+  }
+}

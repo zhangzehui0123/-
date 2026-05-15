@@ -1,0 +1,177 @@
+{
+  "test_set_size": 18,
+  "retrieval": {
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "precision@1": 0.0,
+    "precision@3": 0.0,
+    "precision@5": 0.0,
+    "mrr": 0.0
+  },
+  "faithfulness": {
+    "avg_faithfulness": 4.0,
+    "min_score": 4,
+    "max_score": 4,
+    "details": [
+      {
+        "query": "秦PLUS DM-i的油耗表现怎么样？",
+        "score": 4,
+        "expected_contains": [
+          "3.8",
+          "油耗",
+          "亏电"
+        ]
+      },
+      {
+        "query": "20万以内最好的纯电SUV有哪些？",
+        "score": 4,
+        "expected_contains": [
+          "纯电",
+          "SUV"
+        ]
+      },
+      {
+        "query": "Model 3的辅助驾驶好用吗？",
+        "score": 4,
+        "expected_contains": [
+          "Autopilot",
+          "辅助驾驶"
+        ]
+      },
+      {
+        "query": "理想L7和L9有什么区别？",
+        "score": 4,
+        "expected_contains": [
+          "L7",
+          "L9",
+          "空间"
+        ]
+      },
+      {
+        "query": "汉EV的续航真实吗？高速能跑多远？",
+        "score": 4,
+        "expected_contains": [
+          "续航",
+          "610",
+          "高速"
+        ]
+      },
+      {
+        "query": "哈弗H6家用怎么样？空间大吗？",
+        "score": 4,
+        "expected_contains": [
+          "空间",
+          "家用",
+          "SUV"
+        ]
+      },
+      {
+        "query": "10万左右有什么省油的轿车推荐？",
+        "score": 4,
+        "expected_contains": [
+          "省油",
+          "轿车"
+        ]
+      },
+      {
+        "query": "小鹏P7的智能座舱体验如何？",
+        "score": 4,
+        "expected_contains": [
+          "智能",
+          "XNGP",
+          "辅助驾驶"
+        ]
+      },
+      {
+        "query": "蔚来ET5换电方便吗？",
+        "score": 4,
+        "expected_contains": [
+          "换电",
+          "3分钟"
+        ]
+      },
+      {
+        "query": "凯美瑞和雅阁哪个好？",
+        "score": 4,
+        "expected_contains": [
+          "凯美瑞",
+          "雅阁"
+        ]
+      },
+      {
+        "query": "银河L7的混动系统怎么样？",
+        "score": 4,
+        "expected_contains": [
+          "雷神",
+          "DHT",
+          "混动"
+        ]
+      },
+      {
+        "query": "宝马3系操控怎么样？",
+        "score": 4,
+        "expected_contains": [
+          "操控",
+          "后驱"
+        ]
+      },
+      {
+        "query": "沃尔沃S60安全性怎么样？",
+        "score": 4,
+        "expected_contains": [
+          "安全",
+          "City Safety"
+        ]
+      },
+      {
+        "query": "30万买什么SUV好？",
+        "score": 4,
+        "expected_contains": [
+          "SUV",
+          "30万"
+        ]
+      },
+      {
+        "query": "零跑C11配置真的很高吗？",
+        "score": 4,
+        "expected_contains": [
+          "配置",
+          "全景天窗",
+          "360"
+        ]
+      },
+      {
+        "query": "问界M5的鸿蒙座舱好用吗？",
+        "score": 4,
+        "expected_contains": [
+          "鸿蒙",
+          "华为",
+          "座舱"
+        ]
+      },
+      {
+        "query": "凯迪拉克CT5值得买吗？",
+        "score": 4,
+        "expected_contains": [
+          "后驱",
+          "性价比"
+        ]
+      },
+      {
+        "query": "雷克萨斯ES混动油耗多少？",
+        "score": 4,
+        "expected_contains": [
+          "油耗",
+          "4.8",
+          "混动"
+        ]
+      }
+    ]
+  },
+  "relevance": {
+    "relevance_rate": 1.0,
+    "relevant_count": 18,
+    "total": 18
+  }
+}

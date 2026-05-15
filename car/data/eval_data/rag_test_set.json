@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "query": "秦PLUS DM-i的油耗表现怎么样？",
+        "car_name": "秦PLUS DM-i",
+        "relevant_doc_titles": ["秦PLUS DM-i深度评测：油耗真的只有3.8L？"],
+        "expected_answer_contains": ["3.8", "油耗", "亏电"],
+        "category": "spec_query"
+    },
+    {
+        "id": 2,
+        "query": "20万以内最好的纯电SUV有哪些？",
+        "car_name": null,
+        "relevant_doc_titles": ["元PLUS车主分享：15万级纯电SUV首选", "零跑C11车主分享：15万级SUV配置之王"],
+        "expected_answer_contains": ["纯电", "SUV"],
+        "category": "recommendation"
+    },
+    {
+        "id": 3,
+        "query": "Model 3的辅助驾驶好用吗？",
+        "car_name": "Model 3",
+        "relevant_doc_titles": ["Model 3 2024款评测：依然是标杆吗？"],
+        "expected_answer_contains": ["Autopilot", "辅助驾驶"],
+        "category": "review"
+    },
+    {
+        "id": 4,
+        "query": "理想L7和L9有什么区别？",
+        "car_name": "理想L7",
+        "relevant_doc_titles": ["理想L7深度体验：家庭出行的终极方案？", "理想L9全家出行体验：百万级享受？"],
+        "expected_answer_contains": ["L7", "L9", "空间"],
+        "category": "comparison"
+    },
+    {
+        "id": 5,
+        "query": "汉EV的续航真实吗？高速能跑多远？",
+        "car_name": "汉EV",
+        "relevant_doc_titles": ["汉EV长续航版实测：610km续航真实吗？"],
+        "expected_answer_contains": ["续航", "610", "高速"],
+        "category": "spec_query"
+    },
+    {
+        "id": 6,
+        "query": "哈弗H6家用怎么样？空间大吗？",
+        "car_name": "H6",
+        "relevant_doc_titles": ["哈弗H6长期使用报告：家用SUV的标杆"],
+        "expected_answer_contains": ["空间", "家用", "SUV"],
+        "category": "review"
+    },
+    {
+        "id": 7,
+        "query": "10万左右有什么省油的轿车推荐？",
+        "car_name": null,
+        "relevant_doc_titles": ["秦PLUS DM-i深度评测：油耗真的只有3.8L？", "卡罗拉双擎真实油耗：4.1L不是梦"],
+        "expected_answer_contains": ["省油", "轿车"],
+        "category": "recommendation"
+    },
+    {
+        "id": 8,
+        "query": "小鹏P7的智能座舱体验如何？",
+        "car_name": "P7",
+        "relevant_doc_titles": ["小鹏P7智能体验：辅助驾驶天花板？"],
+        "expected_answer_contains": ["智能", "XNGP", "辅助驾驶"],
+        "category": "review"
+    },
+    {
+        "id": 9,
+        "query": "蔚来ET5换电方便吗？",
+        "car_name": "ET5",
+        "relevant_doc_titles": ["蔚来ET5体验：换电模式的正确打开方式"],
+        "expected_answer_contains": ["换电", "3分钟"],
+        "category": "review"
+    },
+    {
+        "id": 10,
+        "query": "凯美瑞和雅阁哪个好？",
+        "car_name": null,
+        "relevant_doc_titles": ["凯美瑞混动长期测试：省心省钱的代名词"],
+        "expected_answer_contains": ["凯美瑞", "雅阁"],
+        "category": "comparison"
+    },
+    {
+        "id": 11,
+        "query": "银河L7的混动系统怎么样？",
+        "car_name": "银河L7",
+        "relevant_doc_titles": ["银河L7深度评测：雷神混动的实力如何？"],
+        "expected_answer_contains": ["雷神", "DHT", "混动"],
+        "category": "spec_query"
+    },
+    {
+        "id": 12,
+        "query": "宝马3系操控怎么样？",
+        "car_name": "3系",
+        "relevant_doc_titles": ["宝马3系试驾：操控之王的进化"],
+        "expected_answer_contains": ["操控", "后驱"],
+        "category": "review"
+    },
+    {
+        "id": 13,
+        "query": "沃尔沃S60安全性怎么样？",
+        "car_name": "S60",
+        "relevant_doc_titles": ["沃尔沃S60安全体验：为什么说它是最安全的车？"],
+        "expected_answer_contains": ["安全", "City Safety"],
+        "category": "review"
+    },
+    {
+        "id": 14,
+        "query": "30万买什么SUV好？",
+        "car_name": null,
+        "relevant_doc_titles": ["Model Y长续航版真实用车感受", "蔚来ES6家用评测：服务体系是最大加分项"],
+        "expected_answer_contains": ["SUV", "30万"],
+        "category": "recommendation"
+    },
+    {
+        "id": 15,
+        "query": "零跑C11配置真的很高吗？",
+        "car_name": "零跑C11",
+        "relevant_doc_titles": ["零跑C11车主分享：15万级SUV配置之王"],
+        "expected_answer_contains": ["配置", "全景天窗", "360"],
+        "category": "review"
+    },
+    {
+        "id": 16,
+        "query": "问界M5的鸿蒙座舱好用吗？",
+        "car_name": "M5",
+        "relevant_doc_titles": ["问界M5鸿蒙座舱体验：华为生态有多强？"],
+        "expected_answer_contains": ["鸿蒙", "华为", "座舱"],
+        "category": "review"
+    },
+    {
+        "id": 17,
+        "query": "凯迪拉克CT5值得买吗？",
+        "car_name": "CT5",
+        "relevant_doc_titles": ["凯迪拉克CT5试驾：后驱运动轿车的性价比之选"],
+        "expected_answer_contains": ["后驱", "性价比"],
+        "category": "review"
+    },
+    {
+        "id": 18,
+        "query": "雷克萨斯ES混动油耗多少？",
+        "car_name": "ES",
+        "relevant_doc_titles": ["雷克萨斯ES长期使用：可靠性之王的日常"],
+        "expected_answer_contains": ["油耗", "4.8", "混动"],
+        "category": "spec_query"
+    }
+]
